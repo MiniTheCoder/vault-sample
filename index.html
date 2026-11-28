@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>Digital Vault — Sample Storefront</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- 1. Thin Sample Banner -->
+  <div class="sample-banner" role="region" aria-label="Sample page notice">
+    <div class="container sample-banner__inner">
+      <span class="sample-banner__dot" aria-hidden="true"></span>
+      <p id="banner-text">SAMPLE PAGE: placeholder content, not a live store.</p>
+    </div>
+  </div>
+
+  <!-- Minimal Header -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <div class="brand">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__name" id="brand-name"></span>
+        <span class="brand__niche" id="brand-niche"></span>
+      </div>
+      <nav class="header-nav" aria-label="Page sections">
+        <a href="#whats-inside">Inside</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#how-it-works">Delivery</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 2. Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <p class="hero__eyebrow" id="hero-eyebrow"></p>
+        <h1 class="hero__title" id="hero-title"></h1>
+        <p class="hero__subhead" id="hero-subhead"></p>
+
+        <div class="hero__actions">
+          <a href="#pricing" class="btn btn--primary" id="hero-cta">Get the vault</a>
+          <a href="#whats-inside" class="btn btn--ghost">See what's inside</a>
+        </div>
+
+        <ul class="trust-row" id="trust-row" aria-label="Vault guarantees"></ul>
+      </div>
+    </section>
+
+    <!-- 3. What's Inside -->
+    <section class="section" id="whats-inside" aria-labelledby="inside-heading">
+      <div class="container">
+        <div class="section__head">
+          <p class="section__kicker">What's inside</p>
+          <h2 class="section__title" id="inside-heading">Ready-to-drop session files and chains</h2>
+          <p class="section__lead" id="inside-lead"></p>
+        </div>
+        <div class="files-grid" id="files-grid"></div>
+      </div>
+    </section>
+
+    <!-- 4. Pricing -->
+    <section class="section section--tinted" id="pricing" aria-labelledby="pricing-heading">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <p class="section__kicker">Pricing</p>
+          <h2 class="section__title" id="pricing-heading">Pick the pack that fits your sessions</h2>
+          <p class="section__lead">One-time purchase. Instant zip download with setup notes included.</p>
+        </div>
+        <div class="pricing-grid" id="pricing-grid"></div>
+      </div>
+    </section>
+
+    <!-- 5. How It Works -->
+    <section class="section" id="how-it-works" aria-labelledby="how-heading">
+      <div class="container">
+        <div class="section__head">
+          <p class="section__kicker">How it works</p>
+          <h2 class="section__title" id="how-heading">From checkout to your DAW in under two minutes</h2>
+        </div>
+        <ol class="steps-grid" id="steps-grid"></ol>
+      </div>
+    </section>
+
+    <!-- 6. FAQ Accordion -->
+    <section class="section section--tinted" id="faq" aria-labelledby="faq-heading">
+      <div class="container container--narrow">
+        <div class="section__head">
+          <p class="section__kicker">FAQ</p>
+          <h2 class="section__title" id="faq-heading">Common questions</h2>
+        </div>
+        <div class="faq-list" id="faq-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. Footer -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="site-footer__brand" id="footer-brand"></p>
+      <p class="site-footer__disclaimer" id="footer-disclaimer"></p>
+    </div>
+  </footer>
+
+  <!-- Sample Checkout Modal -->
+  <div
+    class="modal-backdrop"
+    id="checkout-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    aria-describedby="modal-message"
+    hidden
+  >
+    <div class="modal" role="document">
+      <div class="modal__badge">Sample Preview</div>
+      <h2 class="modal__title" id="modal-title">Checkout Preview</h2>
+      <p class="modal__selection" id="modal-selection"></p>
+      <p class="modal__message" id="modal-message">
+        This is a sample. In the real version, checkout happens here.
+      </p>
+      <div class="modal__actions">
+        <button type="button" class="btn btn--primary" id="modal-close-btn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
